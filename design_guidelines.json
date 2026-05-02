@@ -1,0 +1,91 @@
+{
+  "theme": "LIGHT",
+  "archetype": "1 (Organic & Earthy)",
+  "emotional_tone": "Grounded, Trustworthy, Simple, Calm, and Community-focused",
+  "typography": {
+    "heading_font": "Cabinet Grotesk",
+    "body_font": "Manrope",
+    "instructions": "Use Cabinet Grotesk for all headings with tracking-tight. Use Manrope for body text. Prohibit Inter. Headings scale: text-4xl to text-6xl for hero, text-2xl to text-3xl for section headers. Overlines must be uppercase, tracking-[0.2em] and tiny."
+  },
+  "colors": {
+    "background": {
+      "main": "#F9F8F6",
+      "description": "Bone-white or warm sand, avoiding pure white for the main app background to reduce clinical feel."
+    },
+    "surface": {
+      "main": "#FFFFFF",
+      "description": "Pure white for cards and floating elements to contrast with the bone-white background."
+    },
+    "primary": {
+      "main": "#2C5E43",
+      "hover": "#3B7556",
+      "description": "Deep Forest Green, used for primary actions, success states, and the tracking timeline."
+    },
+    "secondary": {
+      "main": "#7A9E7E",
+      "description": "Sage green, used for softer backgrounds, tags, and secondary elements."
+    },
+    "accent": {
+      "main": "#C86F5E",
+      "description": "Terracotta/Warm Ochre for warnings (FSSAI expiry), destructive actions, and active map pins."
+    },
+    "text": {
+      "primary": "#2A312B",
+      "secondary": "#5C665F",
+      "description": "Charcoal/Dark Olive for text instead of pure black. Warm tinted greys."
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Generous spacing. p-6, p-8, p-12. Containers must have padding to prevent text collision.",
+    "grid_system": "Bento Grid Protocol. Mode B: Control Room Grid for the Admin Dashboard and NGO Flow. Dense but utilizing all pixels.",
+    "corners": "rounded-2xl (16px) or rounded-3xl for cards. Buttons rounded-full or rounded-xl.",
+    "borders": "1px solid border-stone-200. No heavy shadows. Use soft, diffuse ambient shadow (shadow-sm) if needed."
+  },
+  "components": {
+    "buttons": "Primary: bg-[#2C5E43] text-white hover:bg-[#3B7556]. Fully rounded or rounded-xl.",
+    "cards": "Flat background (white), 1px subtle border, no shadow by default. Hover: slight lift (-translate-y-1), subtle shadow-lg.",
+    "inputs": "Shadcn components heavily customized. Use border-stone-200, focus:ring-2 focus:ring-[#7A9E7E].",
+    "timeline": "Vertical progression timeline. Active node: Deep Forest Green. Inactive: Stone-200. Connectors must be continuous.",
+    "map": "Use react-map-gl with a light/minimalist map style. Pins should be custom SVGs using the brand colors.",
+    "glassmorphism": "Not recommended for this earthy theme. Stick to solid, tactile surfaces (Neumorphism 'Clay & Crisp' variant)."
+  },
+  "motion_and_interactions": {
+    "hover_states": "All interactive elements must have clear hover states. Buttons must change color.",
+    "transitions": "Use specific properties (e.g., transition-colors duration-200 ease-in-out).",
+    "microinteractions": "Subtle scale-up on map pins when clicked. Smooth expansion of accordion items."
+  },
+  "accessibility": {
+    "contrast": "Ensure text meets APCA/WCAG standards. Dark olive text on bone-white background.",
+    "focus": "Clear focus rings on all interactive elements (focus:ring-2 focus:ring-[#2C5E43] focus:outline-none).",
+    "test_ids": "All interactive and key informational elements MUST include a data-testid attribute (kebab-case, role-based)."
+  },
+  "media": {
+    "image_urls": {
+      "ai_food_analysis_icon": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/03fe50fd-66b0-448a-8aa0-427e7858a6a7/images/e6b67b6e07ea5da935384a11f33c807a708c9c9e3c32fc7ffaf95b5fd625b8dd.png",
+        "description": "3D clay style illustration of a food donation box with a checkmark. Use in the Gemini AI analysis results section."
+      },
+      "interactive_map_placeholder": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/03fe50fd-66b0-448a-8aa0-427e7858a6a7/images/fb0346408a78b3479901e2118d1589d711da92e73e9a59a4bac2cf3c67027cca.png",
+        "description": "Minimalist 3D map with glowing green pin. Use as a fallback or decorative image in the NGO Map view."
+      },
+      "donation_sharing_photo": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/03fe50fd-66b0-448a-8aa0-427e7858a6a7/images/cd795f5d7a360b1256e5e5b80789921bf9999462a5ee720d1098c45e50924f77.png",
+        "description": "High quality photo of hands passing food. Use in the Hero section or Donor Registration screen."
+      },
+      "sustainability_hero_bg": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/03fe50fd-66b0-448a-8aa0-427e7858a6a7/images/7850325ea7328e93c1be5c85b2b4eb19c5006380886063b102ef15c27e96af93.png",
+        "description": "Abstract terracotta and sage green shapes. Use as background texture or header overlay."
+      }
+    }
+  },
+  "icons_library": "lucide-react for standard icons, optionally @phosphor-icons/react for more expressive duotone icons.",
+  "instructions_to_main_agent": [
+    "Strictly follow the color palette. Do NOT use standard Tailwind blue or gray. Use stone/zinc for neutrals if needed, but tint them with warmth.",
+    "Ensure all components use the provided 'data-testid' convention.",
+    "For the interactive map, use 'react-map-gl' or 'react-leaflet'. Provide a clean, light-mode tileset.",
+    "For the Gemini AI analysis results, use a visually distinct card, utilizing the 'ai_food_analysis_icon' image.",
+    "The Realtime Status Timeline must be clearly visible on both Donor and NGO sides.",
+    "Use pure HTML/Tailwind for structural layouts (Bento Grid) and use Shadcn for interactive logic (Inputs, Selects, Dialogs)."
+  ]
+}
